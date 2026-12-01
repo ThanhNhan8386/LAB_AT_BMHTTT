@@ -1,7 +1,7 @@
 # LAB 2 - Mã hóa đối xứng hiện đại
 
-**Họ tên:** Lê Thanh Tịnh  
-**MSSV:** 1150080160
+**Họ tên:** Lại Thành Nhân 
+**MSSV:** 1150080151
 
 ## Cách chạy chương trình Java
 
@@ -41,5 +41,4 @@ Nếu muốn dùng chức năng đăng nhập và xem lịch sử:
 3. Chạy tiếp file `demo/sql/02_Tao_Tai_Khoan_SQL.sql`.
 4. Mở chương trình và chọn **Kết nối SQL Server** để nhập thông tin kết nối.
 
----
-Sinh viên: Lê Thanh Tịnh - 1150080160
+
