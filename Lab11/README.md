@@ -1,4 +1,6 @@
+LINK YTB: https://youtu.be/lkXbYx7UDhE
 # LAB 2 - Mã hóa đối xứng hiện đại
+
 
 **Họ tên:** Lại Thành Nhân 
 **MSSV:** 1150080151
