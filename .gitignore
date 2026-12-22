@@ -1,0 +1,32 @@
+
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Original and generated datasets
+dataset/
+
+# Backup repositories
+backups/
+
+# Temporary experiment workspace
+workspace/
+
+# Raw experiment data and logs
+results/
+
+# Credentials
+.env
+.env.*
+config/*.local.txt
+*.pem
+*.key
+
+# IDE
+.vscode/
+
+# Windows
+Thumbs.db
+Desktop.ini
